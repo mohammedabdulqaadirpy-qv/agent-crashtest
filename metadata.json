@@ -1,0 +1,6 @@
+{
+  "name": "agent-crashtest",
+  "description": "Open-source Python safety harness for testing AI agents against prompt injection, secret leaks, premature deletion, failure dishonesty, and hallucination using in-memory fake tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Generated reports & baselines
+reports/
+report*.html
+baseline*.json
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Web preview build artifacts
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
